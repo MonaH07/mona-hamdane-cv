@@ -20,4 +20,4 @@ HTML5, CSS3
 
 ## Author
 
-Mona Hamdane, Software Engineering, Ankara Bilim University
+Mona Hamdane, Software Engineering Student, Ankara Bilim University
